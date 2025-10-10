@@ -1,149 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
-    <link
-      rel="stylesheet"
-      as="style"
-      onload="this.rel='stylesheet'"
-      href="https://fonts.googleapis.com/css2?display=swap&family=Inter:wght@400;500;700;900&family=Noto+Sans:wght@400;500;700;900"
-    />
-    <title>MyNextP - Software & Hardware Solutions</title>
-    <link rel="stylesheet" href="output.css">
-    <style>
-      @keyframes gradientShift {
-        0% { background-position: 0% 50%; }
-        50% { background-position: 100% 50%; }
-        100% { background-position: 0% 50%; }
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="MyNextP provides cutting-edge Software & Hardware Solutions for the future of technology.">
+  <meta name="keywords"
+    content="software solutions, hardware solutions, tech, technology, IT consulting, custom development, engineering">
+  <!-- <meta name="author" content="[Your Name or Company Name]">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="MyNextP - Cutting-Edge Software & Hardware Solutions">
+  <meta property="og:description"
+    content="MyNextP provides cutting-edge Software & Hardware Solutions for the future of technology.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="[Your Full Site URL, e.g., https://www.mynextp.com]">
+  <meta property="og:image" content="[Your Absolute URL to a high-quality preview image (1200x630px is good)]">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image"> 
+  <meta name="twitter:site" content="@[Your Twitter Handle, e.g., @MyNextPTech]">
+  <meta name="twitter:creator" content="@[Your Twitter Handle]">
+  <meta name="twitter:title" content="MyNextP - Software & Hardware Solutions">
+  <meta name="twitter:description"
+    content="We build the future with custom software and robust hardware solutions. See our work!"> -->
+  <meta name="twitter:image" content="[Your Absolute URL to a high-quality preview image]">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+  <link rel="stylesheet" as="style" onload="this.rel='stylesheet'"
+    href="https://fonts.googleapis.com/css2?display=swap&family=Inter:wght@400;500;700;900&family=Noto+Sans:wght@400;500;700;900" />
+  <title>MyNextP - Software & Hardware Solutions</title>
+  <link rel="stylesheet" href="output.css">
+  <style>
+    @keyframes gradientShift {
+      0% {
+        background-position: 0% 50%;
       }
-      .animate-gradient {
-        background-size: 200% 200%;
-        animation: gradientShift 12s ease infinite;
+
+      50% {
+        background-position: 100% 50%;
       }
-      .fade-section {
-        opacity: 0;
-        transform: translateY(20px);
-        transition: all 0.8s ease-out;
+
+      100% {
+        background-position: 0% 50%;
       }
-      .fade-section.show {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    </style>
-  </head>
-  <body class="bg-[#0f172a] text-slate-50" style='font-family: Inter, "Noto Sans", sans-serif;'>
-    <!-- Navbar -->
-    <header class="sticky top-0 z-50 bg-[#0f172a]/80 backdrop-blur-md border-b border-cyan-400/20">
-      <nav class="max-w-7xl mx-auto flex justify-between items-center p-4">
-        <a href="#home" class="text-2xl font-extrabold bg-gradient-to-r from-teal-400 to-lime-400 bg-clip-text text-transparent">
-          MyNextP
-        </a>
-        <ul class="hidden md:flex space-x-6 font-medium">
-          <li><a href="#home" class="hover:text-cyan-400 transition">Home</a></li>
-          <li><a href="#services" class="hover:text-cyan-400 transition">Services</a></li>
-          <li><a href="#about" class="hover:text-cyan-400 transition">About Us</a></li>
-          <li><a href="#contact" class="hover:text-cyan-400 transition">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
+    }
 
-    <!-- Hero -->
-    <section id="home" class="relative flex flex-col justify-center items-center text-center min-h-screen px-6 overflow-hidden fade-section">
-      <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-transparent to-lime-400/10 animate-gradient"></div>
-      <h1 class="text-5xl md:text-6xl font-extrabold mb-6 bg-gradient-to-r from-teal-400 to-lime-400 bg-clip-text text-transparent">
-        Your Next Project, Our Expertise.
-      </h1>
-      <p class="max-w-2xl text-lg md:text-xl text-slate-300 mb-8">
-        Custom software and hardware to power your next big idea.
-      </p>
-      <div class="flex gap-4">
-        <a href="#services" class="px-6 py-3 bg-gradient-to-r from-teal-400 to-lime-400 text-[#0f172a] rounded-lg shadow font-bold hover:opacity-90 hover:shadow-[0_0_15px_rgba(20,184,166,0.6)] transition">
-          Explore Services
-        </a>
-        <a href="#contact" class="px-6 py-3 border border-cyan-400 text-cyan-400 rounded-lg hover:bg-cyan-400 hover:text-[#0f172a] transition">
-          Get in Touch
-        </a>
+    .animate-gradient {
+      /* Increase size for a softer effect */
+      background-size: 400% 400%;
+      /* Increase time and use cubic-bezier for a non-linear, seamless loop */
+      animation: gradientShift 24s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    .fade-section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease-out;
+    }
+
+    .fade-section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="bg-[#0f172a] text-slate-50" style='font-family: Inter, "Noto Sans", sans-serif;'>
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-[#0f172a]/80 backdrop-blur-md border-b border-cyan-400/20">
+    <nav class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <a href="#home"
+        class="text-2xl font-extrabold bg-gradient-to-r from-teal-400 to-lime-400 bg-clip-text text-transparent">
+        MyNextP
+      </a>
+      <ul class="hidden md:flex space-x-6 font-medium">
+        <li><a href="#home" class="hover:text-cyan-400 transition">Home</a></li>
+        <li><a href="#services" class="hover:text-cyan-400 transition">Services</a></li>
+        <li><a href="#about" class="hover:text-cyan-400 transition">About Us</a></li>
+        <li><a href="#contact" class="hover:text-cyan-400 transition">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home"
+    class="relative flex flex-col justify-center items-center text-center min-h-screen px-6 overflow-hidden fade-section">
+    <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-transparent to-lime-400/10 animate-gradient">
+    </div>
+    <h1
+      class="text-5xl md:text-6xl font-extrabold mb-6 bg-gradient-to-r from-teal-400 to-lime-400 bg-clip-text text-transparent">
+      Your Next Project, Our Expertise.
+    </h1>
+    <p class="max-w-2xl text-lg md:text-xl text-slate-300 mb-8">
+      Custom software and hardware to power your next big idea.
+    </p>
+    <div class="flex gap-4">
+      <a href="#services"
+        class="px-6 py-3 bg-gradient-to-r from-teal-400 to-lime-400 text-[#0f172a] rounded-lg shadow font-bold hover:opacity-90 hover:shadow-[0_0_15px_rgba(20,184,166,0.6)] transition">
+        Explore Services
+      </a>
+      <a href="#contact"
+        class="px-6 py-3 border border-cyan-400 text-cyan-400 rounded-lg hover:bg-cyan-400 hover:text-[#0f172a] transition">
+        Get in Touch
+      </a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 max-w-7xl mx-auto px-6 fade-section">
+    <h2 class="text-3xl font-bold text-center mb-12 text-white">Our Services</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div
+        class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-2xl shadow hover:shadow-2xl hover:scale-105 transition transform">
+        <div class="text-cyan-400 text-3xl mb-4">💻</div>
+        <h3 class="text-xl font-semibold mb-2">Custom Software Development</h3>
+        <p class="text-slate-300">Scalable web, mobile, and enterprise systems built around your business goals.</p>
       </div>
-    </section>
-
-    <!-- Services -->
-    <section id="services" class="py-20 max-w-7xl mx-auto px-6 fade-section">
-      <h2 class="text-3xl font-bold text-center mb-12 text-white">Our Services</h2>
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-2xl shadow hover:shadow-2xl hover:scale-105 transition transform">
-          <div class="text-cyan-400 text-3xl mb-4">💻</div>
-          <h3 class="text-xl font-semibold mb-2">Custom Software Development</h3>
-          <p class="text-slate-300">Scalable web, mobile, and enterprise systems built around your business goals.</p>
-        </div>
-        <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-2xl shadow hover:shadow-2xl hover:scale-105 transition transform">
-          <div class="text-cyan-400 text-3xl mb-4">🔧</div>
-          <h3 class="text-xl font-semibold mb-2">Hardware Design & Prototyping</h3>
-          <p class="text-slate-300">Innovative embedded systems and rapid prototypes to bring your products to life.</p>
-        </div>
-        <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-2xl shadow hover:shadow-2xl hover:scale-105 transition transform">
-          <div class="text-cyan-400 text-3xl mb-4">🤖</div>
-          <h3 class="text-xl font-semibold mb-2">AI & Automation</h3>
-          <p class="text-slate-300">Smart automation powered by AI to optimize processes and improve efficiency.</p>
-        </div>
+      <div
+        class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-2xl shadow hover:shadow-2xl hover:scale-105 transition transform">
+        <div class="text-cyan-400 text-3xl mb-4">🔧</div>
+        <h3 class="text-xl font-semibold mb-2">Hardware Design & Prototyping</h3>
+        <p class="text-slate-300">Innovative embedded systems and rapid prototypes to bring your products to life.</p>
       </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="py-20 px-6 bg-[#0f172a] relative overflow-hidden fade-section">
-      <div class="absolute -top-20 -left-20 w-72 h-72 bg-cyan-500/20 rounded-full blur-3xl"></div>
-      <div class="absolute -bottom-20 -right-20 w-72 h-72 bg-lime-400/20 rounded-full blur-3xl"></div>
-      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center relative">
-        <div>
-          <h2 class="text-3xl font-bold mb-6">About Us</h2>
-          <p class="text-slate-300 text-lg leading-relaxed">
-            At <strong>MyNextP</strong>, we believe every great innovation begins with a project. Our team of engineers helps transform ideas into reality through custom <strong>software, hardware, and automation solutions.</strong> From prototypes to enterprise systems, we partner with you to launch what’s next.
-          </p>
-        </div>
-        <div>
-          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Team working" class="rounded-2xl shadow-lg hover:shadow-cyan-400/30 transition" />
-        </div>
+      <div
+        class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-2xl shadow hover:shadow-2xl hover:scale-105 transition transform">
+        <div class="text-cyan-400 text-3xl mb-4">🤖</div>
+        <h3 class="text-xl font-semibold mb-2">AI & Automation</h3>
+        <p class="text-slate-300">Smart automation powered by AI to optimize processes and improve efficiency.</p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Contact -->
-    <section id="contact" class="py-20 px-6 fade-section">
-      <div class="max-w-4xl mx-auto">
-        <h2 class="text-3xl font-bold text-center mb-8">Contact Us</h2>
-        <form class="bg-slate-800/50 backdrop-blur-lg p-8 rounded-2xl shadow-lg space-y-6">
-          <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg bg-slate-900 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-400" required />
-          <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg bg-slate-900 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-400" required />
-          <textarea placeholder="Your Message" rows="4" class="w-full p-3 rounded-lg bg-slate-900 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-400" required></textarea>
-          <button type="submit" class="w-full bg-gradient-to-r from-teal-400 to-lime-400 text-[#0f172a] py-3 rounded-lg font-bold hover:opacity-90 hover:shadow-[0_0_15px_rgba(132,204,22,0.6)] transition">
-            Send Message
-          </button>
-        </form>
+  <!-- About -->
+  <section id="about" class="py-20 px-6 bg-[#0f172a] relative overflow-hidden fade-section">
+    <div class="absolute -top-20 -left-20 w-72 h-72 bg-cyan-500/20 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-20 -right-20 w-72 h-72 bg-lime-400/20 rounded-full blur-3xl"></div>
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center relative">
+      <div>
+        <h2 class="text-3xl font-bold mb-6">About Us</h2>
+        <p class="text-slate-300 text-lg leading-relaxed">
+          At <strong>MyNextP</strong>, we believe every great innovation begins with a project. Our team of engineers
+          helps transform ideas into reality through custom <strong>software, hardware, and automation
+            solutions.</strong> From prototypes to enterprise systems, we partner with you to launch what’s next.
+        </p>
       </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="border-t border-gradient-to-r from-cyan-400 to-lime-400 py-6 fade-section">
-      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center px-6">
-        <p class="text-slate-400">© 2025 MyNextP. All rights reserved.</p>
-        <div class="flex space-x-4 mt-4 md:mt-0">
-          <a href="#" class="hover:text-lime-400 transition">Twitter</a>
-          <a href="#" class="hover:text-lime-400 transition">LinkedIn</a>
-        </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Team working"
+          class="rounded-2xl shadow-lg hover:shadow-cyan-400/30 transition" />
       </div>
-    </footer>
+    </div>
+  </section>
 
-    <!-- Intersection Observer for fade-in -->
-    <script>
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('show');
-          }
-        });
-      }, { threshold: 0.1 });
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 fade-section">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">Contact Us</h2>
+      <form action="#" method="POST" class="mt-10 space-y-6">
+        <input type="text" placeholder="Your Name"
+          class="w-full p-3 rounded-lg bg-slate-900 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-slate-700"
+          required aria-label="Full Name" />
 
-      document.querySelectorAll('.fade-section').forEach(el => observer.observe(el));
-    </script>
-  </body>
+        <input type="email" placeholder="Your Email"
+          class="w-full p-3 rounded-lg bg-slate-900 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-slate-700"
+          required aria-label="Email Address" />
+
+        <textarea placeholder="Your Message" rows="4"
+          class="w-full p-3 rounded-lg bg-slate-900 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-slate-700"
+          required aria-label="Message Content"></textarea>
+
+        <button type="submit"
+          class="w-full bg-gradient-to-r from-teal-400 to-lime-400 text-[#0f172a] py-3 rounded-lg font-bold hover:opacity-90 hover:shadow-[0_0_15px_rgba(132,204,22,0.6)] transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gradient-to-r from-cyan-400 to-lime-400 py-6 fade-section">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center px-6">
+      <p class="text-slate-400">© 2025 MyNextP. All rights reserved.</p>
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-lime-400 transition">Twitter</a>
+        <a href="#" class="hover:text-lime-400 transition">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Intersection Observer for fade-in -->
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-section').forEach(el => observer.observe(el));
+  </script>
+</body>
+
 </html>
